@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=snehabasuthkar108&label=Profile%20views&color=0e75b6&style=flat" alt="snehabasuthkar108" /> </p>
 
-- 🔭 I’m currently working on **Cloud Infrastructure Automation Toolkit**
+- 🔭 I’m currently working on **Cloud Infrastructure Automation**
 
 - 🌱 I’m currently learning **Advanced DevOps**
 
